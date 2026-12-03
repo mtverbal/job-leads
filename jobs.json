@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T16:05:42Z",
+  "updated": "2026-12-03T16:17:53Z",
   "jobs": [
     {
       "id": "wme-JR27359",
@@ -17,26 +17,7 @@
       "note": "Builds entertainment strategies for brand clients: integrations, co-promotions, originals and branded content, from creative brief to execution. Squarely his MTV Beach House / McDonaldland integrated-marketing lane; asks 8+ years of entertainment marketing on the brand, agency, network or studio side.",
       "found": "2026-11-24",
       "added": "2026-11-24",
-      "verified": "2026-12-02"
-    },
-    {
-      "id": "wme-JR28712",
-      "company": "WME",
-      "title": "Senior Manager, Entertainment Content Partnership",
-      "type": "Full-time",
-      "location": "Beverly Hills, CA",
-      "pay": "$95,625–$127,500",
-      "posted": "2026-11-04",
-      "closes": "",
-      "url": "https://wmeimg.wd1.myworkdayjobs.com/WME/job/CA-Beverly-Hills---9601-Wilshire/Senior-Manager--Entertainment-Content-Partnership_JR28712",
-      "lane": "Branded entertainment",
-      "for": "fish",
-      "status": "open",
-      "note": "Links Fortune 500 brands with studios, networks and streamers for product integrations and co-promotions across film, TV and digital. Matches his advertiser-to-programming background; the stretch is that it is deal-making/account work and wants studio brand-partnership experience.",
-      "found": "2026-11-24",
-      "added": "2026-11-24",
-      "verified": "2026-12-01",
-      "check_failures": 1
+      "verified": "2026-12-03"
     },
     {
       "id": "uta-ca1629f8",
@@ -54,7 +35,7 @@
       "note": "Runs UTA's in-house creative studio (design, copy, strategy): pitch decks, branded-content proposals, executive presentations, event creative and UTA's own brand. Big creative-services leadership job; the stretch is that it leans on brand-identity/design leadership, not just writing.",
       "found": "2026-11-24",
       "added": "2026-11-24",
-      "verified": "2026-12-02"
+      "verified": "2026-12-03"
     },
     {
       "id": "salesforce-JR368402",
@@ -72,26 +53,7 @@
       "note": "Exec-comms lead for Salesforce's global Product & Solutions Marketing chief: narratives and presentations for keynotes, customer and leadership events, plus exec coaching and org-wide comms; 10+ yrs comms asked and some presentation-design skill, little media relations. SF hybrid, not LA.",
       "found": "2026-11-21",
       "added": "2026-11-21",
-      "verified": "2026-12-02"
-    },
-    {
-      "id": "cisco-2032341",
-      "company": "Cisco",
-      "title": "Executive Communications Leader - AI Software & Platform team",
-      "type": "Full-time",
-      "location": "San Jose, CA",
-      "pay": "$230,300-$291,900 base",
-      "posted": "2026-11-19",
-      "closes": "2026-12-30",
-      "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/San-Jose-California-US/Executive-Communications-Leader---AI-Software---Platform-team_2032341",
-      "lane": "Exec comms",
-      "for": "fish",
-      "status": "open",
-      "note": "Senior exec-comms lead for Cisco's AI org: keynotes, town halls, leadership presentations and turning complex AI into story; 7+ yrs internal/exec comms asked, some press/analyst work but mostly executive and employee storytelling. San Jose-based.",
-      "found": "2026-11-20",
-      "added": "2026-11-20",
-      "verified": "2026-12-01",
-      "check_failures": 1
+      "verified": "2026-12-03"
     },
     {
       "id": "airbnb-8394407",
@@ -109,7 +71,7 @@
       "note": "Copy-side CD leading Airbnb's in-house creative team on integrated campaigns (film/TV, experiential, social); remote US. Fits his copy + integrated-campaign background; stretch is the strong social-media portfolio it asks for and managing a multi-discipline team.",
       "found": "2026-11-18",
       "added": "2026-11-18",
-      "verified": "2026-12-02"
+      "verified": "2026-12-03"
     },
     {
       "id": "replit-7257790d",
@@ -127,7 +89,7 @@
       "note": "ECD owning Replit's brand campaigns, launches and social; wants someone who writes and has led integrated work at agencies and in-house. Stretch: Bay Area on-site and leading a design-heavy team.",
       "found": "2026-11-18",
       "added": "2026-11-18",
-      "verified": "2026-12-02"
+      "verified": "2026-12-03"
     },
     {
       "id": "salesforce-JR367467",
@@ -145,7 +107,7 @@
       "note": "Writes and shapes executive keynote presentations for Dreamforce and World Tours with senior leaders; the closest thing to his GTC pregame work on the keynote side. Asks 6+ yrs in product marketing, corp comms or exec content; light PR (partners with PR). SF-based, so would mean relocating or commuting.",
       "found": "2026-11-17",
       "added": "2026-11-17",
-      "verified": "2026-12-02"
+      "verified": "2026-12-03"
     },
     {
       "id": "adobe-R171520",
@@ -163,7 +125,8 @@
       "note": "Builds and leads Adobe Creative's in-house copywriting practice across campaigns, brand films and live moments; LA is a listed location. Asks 15+ yrs and a world-class campaign portfolio, so his TV/branded-entertainment range needs framing as copy leadership. Open since September.",
       "found": "2026-11-17",
       "added": "2026-11-17",
-      "verified": "2026-12-02"
+      "verified": "2026-12-02",
+      "check_failures": 1
     },
     {
       "id": "vardaspace-8206748003",
@@ -181,7 +144,7 @@
       "note": "Be the voice of an in-orbit pharma manufacturing startup: launch announcements, campaign copy, billboards, CEO-level pitches, interviewing engineers and making it readable. Asks 5-7+ yrs; ITAR \"US person\" required. Exactly the \"company that makes things needs its story told\" lane; Varda also just opened a Brand & Creative Lead (design-heavy).",
       "found": "2026-11-17",
       "added": "2026-11-17",
-      "verified": "2026-12-02"
+      "verified": "2026-12-03"
     },
     {
       "id": "jackmortonworldwide-4508592009",
@@ -199,7 +162,7 @@
       "note": "Leads general sessions, keynotes and live-show productions for B2B clients; open to US remote. Asks 10-15+ yrs event production and $5M budgets, so it is production leadership more than writing; his GTC live-show experience is the hook.",
       "found": "2026-11-17",
       "added": "2026-11-17",
-      "verified": "2026-12-02"
+      "verified": "2026-12-03"
     },
     {
       "id": "netflix-790319500144",
@@ -217,7 +180,7 @@
       "note": "Brand Creative Studio role shaping creative programs with Netflix's biggest brand partners, incl. new Live-slate partnerships \"entertaining enough to sit alongside our series\"; exactly his MTV Beach House/McDonaldland integrated-marketing through-line. Strategy-titled, but asks for someone who \"enjoys picking up the pen\".",
       "found": "2026-11-14",
       "added": "2026-11-14",
-      "verified": "2026-12-02"
+      "verified": "2026-12-03"
     },
     {
       "id": "twitch-8901014002",
@@ -235,7 +198,7 @@
       "note": "Owns company All Hands as \"programming, not just a company meeting\": run of show, segments, speaker prep, live production; plus exec messaging for org changes. Internal-comms title, but the core is show-writing; asks 5+ yrs, no media relations. LA is an allowed work location.",
       "found": "2026-11-14",
       "added": "2026-11-14",
-      "verified": "2026-12-02"
+      "verified": "2026-12-03"
     },
     {
       "id": "twitch-8792843002",
@@ -253,7 +216,7 @@
       "note": "Reports to the CMO, leads global creative team and agencies across visual and verbal brand; 10+ yrs creative/advertising leadership. Stretch: leans brand/design leadership and portfolio of campaigns rather than writing. Open since September.",
       "found": "2026-11-14",
       "added": "2026-11-14",
-      "verified": "2026-12-02"
+      "verified": "2026-12-03"
     },
     {
       "id": "roblox-8167425",
@@ -271,7 +234,7 @@
       "note": "Applied Oct 8, 2026. Runs Roblox's in-house marketing studio (copy, design, video), managing copywriters and art directors; wants 12+ yrs creative with 3-5 leading teams. Stretch: Bay Area office, and it's design-and-copy leadership more than show writing. Open since September.",
       "found": "2026-10-08",
       "added": "2026-10-08",
-      "verified": "2026-12-02"
+      "verified": "2026-12-03"
     },
     {
       "id": "duolingo-8442932002",
@@ -289,7 +252,7 @@
       "note": "Sets creative vision for the most comedy-driven brand in tech (campaigns, video, experiential, partnerships), leading in-house creatives and agencies. Stretch: NYC, and it's been open since February.",
       "found": "2026-10-08",
       "added": "2026-10-08",
-      "verified": "2026-12-02"
+      "verified": "2026-12-03"
     },
     {
       "id": "obexp-8694084002",
@@ -307,7 +270,7 @@
       "note": "LA-based agency CD: leads pitches and integrated experiential and virtual campaigns, manages creatives. Wants 8+ yrs experiential marketing, 3 at an agency; your MTV Beach House and GTC work is the case to make. (Open since August.) (Open since August.)",
       "found": "2026-10-08",
       "added": "2026-10-08",
-      "verified": "2026-12-02"
+      "verified": "2026-12-03"
     },
     {
       "id": "twilio-8208337",
@@ -325,25 +288,7 @@
       "note": "Holds the pen for the CPTO: keynotes, presentations, blogs, all-hands content. Stretch: asks for 10+ yrs in communications with 3+ in exec comms and 5+ in tech; your press releases and GTC work are the argument. Open since September.",
       "found": "2026-10-08",
       "added": "2026-10-08",
-      "verified": "2026-12-02"
-    },
-    {
-      "id": "nve-8140345",
-      "company": "NVE Experience Agency",
-      "title": "Executive Producer, Entertainment",
-      "type": "Full-time",
-      "location": "New York (remote considered)",
-      "pay": "$140,000-$160,000",
-      "posted": "2026-08-18",
-      "closes": "",
-      "url": "https://job-boards.greenhouse.io/nve/jobs/8140345",
-      "lane": "Experiential production",
-      "for": "fish",
-      "status": "open",
-      "note": "Stretch: runs premieres, screenings and fan activations for studios and streamers, but it's budgets and load-ins, not writing. 10+ yrs event production. (Open since August.)",
-      "found": "2026-10-08",
-      "added": "2026-10-08",
-      "verified": "2026-12-02"
+      "verified": "2026-12-03"
     },
     {
       "id": "nve-8175036",
@@ -361,7 +306,7 @@
       "note": "Runs B2B conferences, trade shows and exec summits end to end; 7-10 yrs event production. Open since September.",
       "found": "2026-10-08",
       "added": "2026-10-08",
-      "verified": "2026-12-02"
+      "verified": "2026-12-03"
     },
     {
       "id": "jackmortonworldwide-4295001009",
@@ -379,7 +324,7 @@
       "note": "Creative vision across medical-congress experiences; asks 10-15+ years of creative leadership. Stretch: healthcare/scientific subject matter, Chicago. Open since September.",
       "found": "2026-10-09",
       "added": "2026-10-09",
-      "verified": "2026-12-02"
+      "verified": "2026-12-03"
     },
     {
       "id": "nve-8021195",
@@ -397,7 +342,7 @@
       "note": "Event producer running programs up to $1M; open since June.",
       "found": "2026-10-10",
       "added": "2026-10-10",
-      "verified": "2026-12-02"
+      "verified": "2026-12-03"
     },
     {
       "id": "nve-8126099",
@@ -415,7 +360,7 @@
       "note": "In-person production manager linking the office and the Treehouse fabrication/scenic shop in LA. (Open since August.) (Open since August.)",
       "found": "2026-10-11",
       "added": "2026-10-11",
-      "verified": "2026-12-02"
+      "verified": "2026-12-03"
     },
     {
       "id": "spacex-8779846002",
@@ -433,25 +378,7 @@
       "note": "Advises executives and runs leadership speaking programs, change and crisis comms, and company-wide messaging. 5+ yrs comms (10+ preferred). Requires US person status for export rules (ITAR). Stretch: internal-comms background expected. Open since September.",
       "found": "2026-10-11",
       "added": "2026-10-11",
-      "verified": "2026-12-02"
-    },
-    {
-      "id": "datadog-8196977",
-      "company": "Datadog",
-      "title": "Principal Copywriter, Brand Editorial",
-      "type": "Full-time",
-      "location": "New York, NY (office-based)",
-      "pay": "$153,000-$204,000",
-      "posted": "2026-09-22",
-      "closes": "",
-      "url": "https://job-boards.greenhouse.io/datadog/jobs/8196977",
-      "lane": "Brand copy / editorial",
-      "for": "fish",
-      "status": "open",
-      "note": "Founding writer on a brand team of designers, motion artists and producers; senior concept-and-voice role. NYC office, so relocation or travel needed. Open since September.",
-      "found": "2026-10-12",
-      "added": "2026-10-12",
-      "verified": "2026-12-02"
+      "verified": "2026-12-03"
     },
     {
       "id": "databricks-8816442002",
@@ -469,7 +396,7 @@
       "note": "Media Productions team producing on-demand video and live production for the company behind Data + AI Summit. Open since September.",
       "found": "2026-10-12",
       "added": "2026-10-12",
-      "verified": "2026-12-02"
+      "verified": "2026-12-03"
     },
     {
       "id": "figma-6204556004",
@@ -487,7 +414,7 @@
       "note": "Defines what video does for the Figma brand and builds the operation around it. Open since September.",
       "found": "2026-10-12",
       "added": "2026-10-12",
-      "verified": "2026-12-02"
+      "verified": "2026-12-03"
     },
     {
       "id": "stripe-8265686",
@@ -505,7 +432,7 @@
       "note": "Experienced writer developing data-backed theses and original content on how startups and AI-native businesses grow.",
       "found": "2026-10-12",
       "added": "2026-10-12",
-      "verified": "2026-12-02"
+      "verified": "2026-12-03"
     },
     {
       "id": "stripe-8203216",
@@ -523,7 +450,7 @@
       "note": "Senior editorial leader on Stripe's Narrative & Editorial team; asks 8+ years in editorial/writing/creative development. Writing and creative leadership, no PR requirement. Open since September.",
       "found": "2026-10-13",
       "added": "2026-10-13",
-      "verified": "2026-12-02"
+      "verified": "2026-12-03"
     },
     {
       "id": "hasbro-4411045009",
@@ -541,7 +468,7 @@
       "note": "Leads brand-experience creative for Hasbro toys and games; asks 15+ years of creative leadership at consumer brands. Boston-based, a stretch from LA. Open since September.",
       "found": "2026-10-13",
       "added": "2026-10-13",
-      "verified": "2026-12-02"
+      "verified": "2026-12-03"
     },
     {
       "id": "hasbro-4408069009",
@@ -559,7 +486,7 @@
       "note": "Leads campaign creative across Hasbro toys, including launch video content; asks 10+ years. Marketing-side creative leadership, like his integrated-marketing background. Open since September.",
       "found": "2026-10-13",
       "added": "2026-10-13",
-      "verified": "2026-12-02"
+      "verified": "2026-12-03"
     },
     {
       "id": "airbnb-8259671",
@@ -577,7 +504,7 @@
       "note": "Leads engineering-audience brand content and storytelling for Airbnb tech.",
       "found": "2026-10-15",
       "added": "2026-10-15",
-      "verified": "2026-12-02"
+      "verified": "2026-12-03"
     },
     {
       "id": "roku-8265661",
@@ -595,7 +522,7 @@
       "note": "Leads concept and production of Roku brand films and idents in 'Roku City', explicitly funny/character-driven; a marketing team's job done as entertainment. Hands-on post-production fluency expected.",
       "found": "2026-10-16",
       "added": "2026-10-16",
-      "verified": "2026-12-02"
+      "verified": "2026-12-03"
     },
     {
       "id": "figma-6207950004",
@@ -613,7 +540,7 @@
       "note": "Story Studio team: interviews, narrative and multimedia content about product design; asks 5+ years. Open since September.",
       "found": "2026-10-17",
       "added": "2026-10-17",
-      "verified": "2026-12-02"
+      "verified": "2026-12-03"
     },
     {
       "id": "anthropic-5442842008",
@@ -631,7 +558,7 @@
       "note": "Embedded comms partner to GTM org, writes on behalf of executives; not newsletter-only.",
       "found": "2026-10-17",
       "added": "2026-10-17",
-      "verified": "2026-12-02"
+      "verified": "2026-12-03"
     },
     {
       "id": "nve-8318895",
@@ -649,7 +576,7 @@
       "note": "Senior CD role centered on B2B activations incl. keynotes, hospitality and entertainment projects; LA-based option. Skews experiential/spatial but storytelling-led.",
       "found": "2026-10-24",
       "added": "2026-10-24",
-      "verified": "2026-12-02"
+      "verified": "2026-12-03"
     },
     {
       "id": "riotgames-8293677",
@@ -667,7 +594,7 @@
       "note": "Brand marketing role on an unannounced Riot game, based in LA.",
       "found": "2026-10-24",
       "added": "2026-10-24",
-      "verified": "2026-12-02"
+      "verified": "2026-12-03"
     },
     {
       "id": "scaleai-4747295005",
@@ -685,7 +612,7 @@
       "note": "Contract gig work: paid part-time advisor who shares craft and judgment with ML teams, reviews model output and makes commissioned creative work; asks for a leading creator in their field with a portfolio, rolling review. Pay shown is hourly.",
       "found": "2026-10-25",
       "added": "2026-10-25",
-      "verified": "2026-12-02"
+      "verified": "2026-12-03"
     },
     {
       "id": "andurilindustries-5243378007",
@@ -703,7 +630,7 @@
       "note": "Brand copywriter for Anduril's marketing team: campaigns, manifestos, launch films, product naming; wants an 'experienced' writer, no years stated. Good for a friend; Fish could stretch to it. Defense company, check clearance needs on the posting.",
       "found": "2026-10-29",
       "added": "2026-10-29",
-      "verified": "2026-12-02"
+      "verified": "2026-12-03"
     },
     {
       "id": "netflix-790315820670",
@@ -721,7 +648,7 @@
       "note": "Creative producer running integrated sponsor campaigns inside live sports broadcasts: close to his MTV/Tonight Show integrated-marketing through-line; stretch is sports/physical-production focus rather than writing. Open since May.",
       "found": "2026-10-31",
       "added": "2026-10-31",
-      "verified": "2026-12-02"
+      "verified": "2026-12-03"
     },
     {
       "id": "anthropic-5468266008",
@@ -739,7 +666,7 @@
       "note": "Builds executive-audience content and speaker bench for briefings and advisory boards; asks for product-marketing/narrative background, no media relations. Stretch: SF/NYC and tech-product depth.",
       "found": "2026-10-31",
       "added": "2026-10-31",
-      "verified": "2026-12-02"
+      "verified": "2026-12-03"
     },
     {
       "id": "reddit-8191664",
@@ -757,7 +684,7 @@
       "note": "In-house KarmaLab creative strategist turning advertisers' goals into campaign ideas for media & entertainment clients.",
       "found": "2026-10-31",
       "added": "2026-10-31",
-      "verified": "2026-12-02"
+      "verified": "2026-12-03"
     },
     {
       "id": "roku-8278228",
@@ -775,7 +702,7 @@
       "note": "Creative project management for Roku's in-house brand/creative team in Santa Monica.",
       "found": "2026-11-06",
       "added": "2026-11-06",
-      "verified": "2026-12-02"
+      "verified": "2026-12-03"
     },
     {
       "id": "netflix-790316330050",
@@ -793,7 +720,7 @@
       "note": "Leads creative concepting and production for Netflix's live sports and entertainment campaigns (NFL, WWE, FIFA), working with talent and folding sponsors and brands into the work; close to his MTV Beach House and Tonight Show integration background. It's a marketing-creative manager role, not a writing job. Open since August.",
       "found": "2026-11-11",
       "added": "2026-11-11",
-      "verified": "2026-12-02"
+      "verified": "2026-12-03"
     },
     {
       "id": "pmc-4749920005",
@@ -811,7 +738,7 @@
       "note": "Runs Billboard's video series and live/event content (Grammys, SXSW, Latin Music Week) incl. scripts and treatments; fits his live-show writer-producer work. Stretch: wants 10+ yrs video production with YouTube growth metrics, managing a 5-10 person production team, and a deep music-culture fan; Spanish a plus.",
       "found": "2026-11-12",
       "added": "2026-11-12",
-      "verified": "2026-12-02"
+      "verified": "2026-12-03"
     },
     {
       "id": "relativity-8937107002",
@@ -829,7 +756,7 @@
       "note": "Owns Terran R launch campaign including full livestream production (show development, scripting, creative direction, on-camera talent), exec presentations and exec ghostwriting: close to his GTC pregame shows. Big caveat: asks 15+ yrs corporate comms and leads media relations and crisis comms, so heavy PR is expected.",
       "found": "2026-11-12",
       "added": "2026-11-12",
-      "verified": "2026-12-02"
+      "verified": "2026-12-03"
     },
     {
       "id": "obexp-8935870002",
@@ -847,7 +774,7 @@
       "note": "Leads production for brand experiences (clients Nike, Meta, Stripe, OpenAI): budgets, vendors, producers, on-site execution.",
       "found": "2026-11-12",
       "added": "2026-11-12",
-      "verified": "2026-12-02"
+      "verified": "2026-12-03"
     },
     {
       "id": "netflix-790318192983",
@@ -865,7 +792,7 @@
       "note": "Global Corporate Events team: plans and runs Netflix advertising events and guest experiences. Open since August.",
       "found": "2026-11-12",
       "added": "2026-11-12",
-      "verified": "2026-12-02"
+      "verified": "2026-12-03"
     },
     {
       "id": "wikimedia-8138079",
@@ -883,7 +810,7 @@
       "note": "Primary writing partner to the CEO: speeches, remarks, talking points, thought-leadership platforms and speaker prep; 10+ yrs comms with C-suite support asked, so expects real comms background; media prep is part of it but media relations sits with another team. Open since August.",
       "found": "2026-11-13",
       "added": "2026-11-13",
-      "verified": "2026-12-02"
+      "verified": "2026-12-03"
     },
     {
       "id": "figma-6232528004",
@@ -901,7 +828,7 @@
       "note": "Leads creative for Figma's Config conference and brand activations, managing 2-5 designers; needs a design/visual portfolio for events.",
       "found": "2026-11-13",
       "added": "2026-11-13",
-      "verified": "2026-12-02"
+      "verified": "2026-12-03"
     },
     {
       "id": "netflix-790319444236",
@@ -919,7 +846,7 @@
       "note": "Leads UCAN Film production management team and oversees several features a year as show-facing exec.",
       "found": "2026-11-13",
       "added": "2026-11-13",
-      "verified": "2026-12-02"
+      "verified": "2026-12-03"
     },
     {
       "id": "crookedmedia-8046474003",
@@ -937,7 +864,7 @@
       "note": "LA copywriter for the podcast company: promo copy, host-read ad punch-up, merch and live-tour marketing, working with in-house comedy writers.",
       "found": "2026-11-13",
       "added": "2026-11-13",
-      "verified": "2026-12-02"
+      "verified": "2026-12-03"
     },
     {
       "id": "scopely-5457578008",
@@ -955,7 +882,7 @@
       "note": "Consumer comms for MONOPOLY GO!: talent partnerships, activations, player stories; mostly earned media/pitching, 5+ yrs.",
       "found": "2026-11-14",
       "added": "2026-11-14",
-      "verified": "2026-12-02"
+      "verified": "2026-12-03"
     },
     {
       "id": "linear-f16dd5e9",
@@ -973,7 +900,7 @@
       "note": "Project-manages the in-house creative studio across brand, marketing and launches; 5+ yrs creative production.",
       "found": "2026-11-14",
       "added": "2026-11-14",
-      "verified": "2026-12-02"
+      "verified": "2026-12-03"
     },
     {
       "id": "netflix-790319460323",
@@ -991,7 +918,7 @@
       "note": "Ops/project support to the VP of Production at Netflix Animation; 6+ yrs animation production or studio ops.",
       "found": "2026-11-14",
       "added": "2026-11-14",
-      "verified": "2026-12-02"
+      "verified": "2026-12-03"
     },
     {
       "id": "dropbox-8249957",
@@ -1009,7 +936,7 @@
       "note": "Plans and runs integrated marketing campaigns across channels for Dropbox; remote US.",
       "found": "2026-11-15",
       "added": "2026-11-15",
-      "verified": "2026-12-02"
+      "verified": "2026-12-03"
     },
     {
       "id": "obexp-8753582002",
@@ -1027,7 +954,7 @@
       "note": "Leads the production department at an experiential agency (Nike, NFL, Meta activations); senior production ops, not writing. Open since August.",
       "found": "2026-11-15",
       "added": "2026-11-15",
-      "verified": "2026-12-02"
+      "verified": "2026-12-03"
     },
     {
       "id": "obexp-8603540002",
@@ -1045,7 +972,7 @@
       "note": "Manages production of brand activations and events at OBE. Open since June.",
       "found": "2026-11-15",
       "added": "2026-11-15",
-      "verified": "2026-12-02"
+      "verified": "2026-12-03"
     },
     {
       "id": "scopely-5413351008",
@@ -1063,7 +990,7 @@
       "note": "Producer on the MONOPOLY GO! mobile game team, keeping live content and features on schedule. Open since September.",
       "found": "2026-11-15",
       "added": "2026-11-15",
-      "verified": "2026-12-02"
+      "verified": "2026-12-03"
     },
     {
       "id": "netflix-790318304069",
@@ -1081,7 +1008,7 @@
       "note": "Producer & director's assistant at Netflix's Inkubator, making animated content with GenAI-native pipelines. Open since September.",
       "found": "2026-11-15",
       "added": "2026-11-15",
-      "verified": "2026-12-02"
+      "verified": "2026-12-03"
     },
     {
       "id": "netflix-790316544139",
@@ -1099,7 +1026,7 @@
       "note": "Marketing strategy for Netflix live sports and live events titles, from audience goals to campaign architecture. Open since August.",
       "found": "2026-11-15",
       "added": "2026-11-15",
-      "verified": "2026-12-02"
+      "verified": "2026-12-03"
     },
     {
       "id": "sphereentertainment-5285501007",
@@ -1117,7 +1044,7 @@
       "note": "Leads art direction and original and branded content for the Sphere Exosphere and interior screens; 10+ yrs directing, heavily visual and design-led.",
       "found": "2026-11-16",
       "added": "2026-11-16",
-      "verified": "2026-12-02"
+      "verified": "2026-12-03"
     },
     {
       "id": "prizepicks-8203413003",
@@ -1135,7 +1062,7 @@
       "note": "Hands-on creative director for a daily fantasy sports brand, leading design, copy and creative ops across OOH, TV and social; visual-led player-coach role.",
       "found": "2026-11-16",
       "added": "2026-11-16",
-      "verified": "2026-12-02"
+      "verified": "2026-12-03"
     },
     {
       "id": "whalarinc-6255621004",
@@ -1153,7 +1080,7 @@
       "note": "Manager-level concepting and creator briefs at a creator and social agency (Accenture Song); 5-7 yrs.",
       "found": "2026-11-16",
       "added": "2026-11-16",
-      "verified": "2026-12-02"
+      "verified": "2026-12-03"
     },
     {
       "id": "netflix-790318471725",
@@ -1171,7 +1098,7 @@
       "note": "Runs social marketing for Netflix's comedy brand Netflix Is a Joke. Open since September.",
       "found": "2026-11-16",
       "added": "2026-11-16",
-      "verified": "2026-12-02"
+      "verified": "2026-12-03"
     },
     {
       "id": "skyryse-8332720",
@@ -1189,7 +1116,7 @@
       "note": "Junior social video and content role at an El Segundo aviation-tech company.",
       "found": "2026-11-16",
       "added": "2026-11-16",
-      "verified": "2026-12-02"
+      "verified": "2026-12-03"
     },
     {
       "id": "vardaspace-8206745003",
@@ -1207,7 +1134,7 @@
       "note": "Sets visual identity and voice and leads a small photo/video/copy team at a space startup; wants a hands-on designer-photographer, 7+ yrs. ITAR US person.",
       "found": "2026-11-17",
       "added": "2026-11-17",
-      "verified": "2026-12-02"
+      "verified": "2026-12-03"
     },
     {
       "id": "vardaspace-8206746003",
@@ -1225,7 +1152,7 @@
       "note": "First in-house shooter/producer/editor capturing spacecraft builds, testing and capsule recoveries; 5-8 yrs. ITAR US person.",
       "found": "2026-11-17",
       "added": "2026-11-17",
-      "verified": "2026-12-02"
+      "verified": "2026-12-03"
     },
     {
       "id": "vardaspace-8206747003",
@@ -1243,25 +1170,7 @@
       "note": "Build Varda's events function from scratch: trade shows, customer demos, reentry watch parties; 5+ yrs. ITAR US person.",
       "found": "2026-11-17",
       "added": "2026-11-17",
-      "verified": "2026-12-02"
-    },
-    {
-      "id": "elastic-8360665",
-      "company": "Elastic",
-      "title": "Cinematographer/Video Editor",
-      "type": "Full-time",
-      "location": "US remote",
-      "pay": "$74,200–$117,400 (higher in select metros)",
-      "posted": "2026-11-17",
-      "closes": "",
-      "url": "https://job-boards.greenhouse.io/elastic/jobs/8360665",
-      "lane": "Video production",
-      "for": "all",
-      "status": "open",
-      "note": "Shoot and cut executive thought leadership, customer stories, launches and event coverage for an in-house video team; some global travel.",
-      "found": "2026-11-17",
-      "added": "2026-11-17",
-      "verified": "2026-12-02"
+      "verified": "2026-12-03"
     },
     {
       "id": "jackmortonworldwide-4508568009",
@@ -1279,7 +1188,7 @@
       "note": "Senior production leadership across a high-volume portfolio of tech-client live events; 12+ yrs.",
       "found": "2026-11-17",
       "added": "2026-11-17",
-      "verified": "2026-12-02"
+      "verified": "2026-12-03"
     },
     {
       "id": "stripe-8376773",
@@ -1297,7 +1206,7 @@
       "note": "Builds tailored narratives and presentation content for Stripe executive briefings; asks for 7-10 yrs account planning/strategy, so a sales-enablement hybrid.",
       "found": "2026-11-18",
       "added": "2026-11-18",
-      "verified": "2026-12-02"
+      "verified": "2026-12-03"
     },
     {
       "id": "la28careers-8205675003",
@@ -1315,7 +1224,7 @@
       "note": "Senior manager producing in-venue sport presentation shows for the 2028 Olympics; requires 7+ yrs international sport presentation and Olympic/multi-sport show-calling experience.",
       "found": "2026-11-18",
       "added": "2026-11-18",
-      "verified": "2026-12-02"
+      "verified": "2026-12-03"
     },
     {
       "id": "crookedmedia-8207686003",
@@ -1333,7 +1242,7 @@
       "note": "Clips and packages news and Crooked podcast moments into social video; 3+ yrs, political news instincts.",
       "found": "2026-11-18",
       "added": "2026-11-18",
-      "verified": "2026-12-02"
+      "verified": "2026-12-03"
     },
     {
       "id": "relativity-8943551002",
@@ -1351,7 +1260,7 @@
       "note": "Contract role planning and running employee events and recognition programs at Relativity's Long Beach HQ.",
       "found": "2026-11-18",
       "added": "2026-11-18",
-      "verified": "2026-12-02"
+      "verified": "2026-12-03"
     },
     {
       "id": "nve-8397431",
@@ -1369,7 +1278,7 @@
       "note": "Entry-level coordinator on brand experiential and event projects (reposted under a new ID).",
       "found": "2026-11-18",
       "added": "2026-11-18",
-      "verified": "2026-12-02"
+      "verified": "2026-12-03"
     },
     {
       "id": "hp-3170450",
@@ -1387,7 +1296,7 @@
       "note": "Leads the comms team for HP's Commercial Organization: executive speeches, presentations, videos and high-profile leader moments, plus sales/channel and employee storytelling. Squarely the 'hardware company that needs its story told' lane; stretch: asks 12+ yrs of corporate/exec comms and team leadership, light on media relations, Palo Alto-based.",
       "found": "2026-11-19",
       "added": "2026-11-19",
-      "verified": "2026-12-02"
+      "verified": "2026-12-03"
     },
     {
       "id": "riotgames-8375540",
@@ -1405,7 +1314,7 @@
       "note": "Mid-level producer shaping weekly LCS esports broadcasts: storylines, features, run-of-show, sponsor integrations, global events (Worlds, MSI). 4+ yrs broadcast production; esports knowledge required.",
       "found": "2026-11-19",
       "added": "2026-11-19",
-      "verified": "2026-12-02"
+      "verified": "2026-12-03"
     },
     {
       "id": "hugeinc-8268882",
@@ -1423,7 +1332,7 @@
       "note": "Art-side CD for the design agency's own brand: campaign concepts, social, events, podcast design; supported by a copywriter. Wants 8+ yrs art direction/brand design.",
       "found": "2026-11-19",
       "added": "2026-11-19",
-      "verified": "2026-12-02"
+      "verified": "2026-12-03"
     },
     {
       "id": "crunchyroll-8337627",
@@ -1441,7 +1350,7 @@
       "note": "Contract role planning and orchestrating global anime marketing campaigns across brand, franchise and regional teams; 5+ yrs campaign management.",
       "found": "2026-11-19",
       "added": "2026-11-19",
-      "verified": "2026-12-02"
+      "verified": "2026-12-03"
     },
     {
       "id": "riotgames-8384339",
@@ -1459,7 +1368,7 @@
       "note": "Leads VALORANT publishing campaigns for the Americas, incl. VCT esports moments; briefs and stewards creative with agencies. 5+ yrs brand management.",
       "found": "2026-11-19",
       "added": "2026-11-19",
-      "verified": "2026-12-02"
+      "verified": "2026-12-03"
     },
     {
       "id": "olipop-8208505003",
@@ -1477,7 +1386,7 @@
       "note": "Runs shopper/retail creative programs (displays, POS, packaging) from brief to final artwork for the soda brand; 8+ yrs creative program management.",
       "found": "2026-11-19",
       "added": "2026-11-19",
-      "verified": "2026-12-02"
+      "verified": "2026-12-03"
     },
     {
       "id": "reddit-8406146",
@@ -1495,7 +1404,7 @@
       "note": "Leads a team of creative strategists in KarmaLab, Reddit's in-house ad creative group, pitching C-suite advertisers.",
       "found": "2026-11-20",
       "added": "2026-11-20",
-      "verified": "2026-12-02"
+      "verified": "2026-12-03"
     },
     {
       "id": "pmc-4755163005",
@@ -1513,7 +1422,7 @@
       "note": "Live photo editing and captioning at the Oscars, Grammys, Golden Globes, Emmys and premieres; nights and weekends.",
       "found": "2026-11-20",
       "added": "2026-11-20",
-      "verified": "2026-12-02"
+      "verified": "2026-12-03"
     },
     {
       "id": "netflix-790319557901",
@@ -1531,7 +1440,7 @@
       "note": "Owns the programming calendar (trivia nights, character appearances, pop-ups) across all Netflix House venues.",
       "found": "2026-11-20",
       "added": "2026-11-20",
-      "verified": "2026-12-02"
+      "verified": "2026-12-03"
     },
     {
       "id": "netflix-790319479285",
@@ -1549,7 +1458,7 @@
       "note": "Audience strategy for Tudum and Netflix Publishing on priority titles, working with editorial and creative teams.",
       "found": "2026-11-20",
       "added": "2026-11-20",
-      "verified": "2026-12-02"
+      "verified": "2026-12-03"
     },
     {
       "id": "spacex-8942087002",
@@ -1567,7 +1476,7 @@
       "note": "Community-relations and PR outreach for SpaceX's Hawthorne and Vandenberg sites, plus prepping execs and presentations for speaking events; 5+ yrs, requires Air Force/NASA background checks.",
       "found": "2026-11-22",
       "added": "2026-11-22",
-      "verified": "2026-12-02"
+      "verified": "2026-12-03"
     },
     {
       "id": "vast-4730722006",
@@ -1585,7 +1494,7 @@
       "note": "Commercial space-station company's senior copywriter under the Director of Communications: brand narrative, video scripts, events and presentations, web and social; asks 5+ years copy, no PR/media-relations duties and no citizenship requirement stated. Pay is below his level.",
       "found": "2026-11-23",
       "added": "2026-11-23",
-      "verified": "2026-12-02"
+      "verified": "2026-12-03"
     },
     {
       "id": "webtoon-e21a2e31",
@@ -1603,7 +1512,7 @@
       "note": "Develop original webcomic story concepts and adapt Korean/Japanese scripts for the US market, matching scripts to studios and freelancers; wants Korea/Japan cultural fluency.",
       "found": "2026-11-23",
       "added": "2026-11-23",
-      "verified": "2026-12-02"
+      "verified": "2026-12-03"
     },
     {
       "id": "webtoon-092f9214",
@@ -1621,7 +1530,7 @@
       "note": "Contract marketing coordinator for WEBTOON's Marvel Comics program: campaign calendars, approvals and brand social; 2–4 years marketing/social experience.",
       "found": "2026-11-23",
       "added": "2026-11-23",
-      "verified": "2026-12-02"
+      "verified": "2026-12-03"
     },
     {
       "id": "uta-578bcf76",
@@ -1639,7 +1548,7 @@
       "note": "UTA Advisory role securing film/TV product placements for brands like Google and Coca-Cola; reads scripts and pitches projects to clients. Requires existing production relationships.",
       "found": "2026-11-24",
       "added": "2026-11-24",
-      "verified": "2026-12-02"
+      "verified": "2026-12-03"
     },
     {
       "id": "buzzfeed-8412472",
@@ -1657,7 +1566,7 @@
       "note": "Curates and creates vertical video for BuzzFeed, Tasty and BuzzFeed Celeb on TikTok/Reels/Shorts; 3–6 pieces a day, LA office Tue/Wed.",
       "found": "2026-11-24",
       "added": "2026-11-24",
-      "verified": "2026-12-02"
+      "verified": "2026-12-03"
     },
     {
       "id": "buzzfeed-8412436",
@@ -1675,7 +1584,7 @@
       "note": "Same vertical-video producer role as above on a Wed–Sun weekend-coverage schedule; LA office Wednesdays.",
       "found": "2026-11-24",
       "added": "2026-11-24",
-      "verified": "2026-12-02"
+      "verified": "2026-12-03"
     },
     {
       "id": "pmc-4757793005",
@@ -1693,7 +1602,7 @@
       "note": "Deadline reporter covering the business of television: breaking news, exclusives and interviews, sourced from execs, agents and publicists.",
       "found": "2026-11-24",
       "added": "2026-11-24",
-      "verified": "2026-12-02"
+      "verified": "2026-12-03"
     },
     {
       "id": "nexstar-REQ-41688",
@@ -1711,7 +1620,7 @@
       "note": "Produces and writes KTLA's top-rated live morning newscasts, including entertainment segments; open since August.",
       "found": "2026-11-24",
       "added": "2026-11-24",
-      "verified": "2026-12-02"
+      "verified": "2026-12-03"
     },
     {
       "id": "mozilla-8337384",
@@ -1729,7 +1638,7 @@
       "note": "Head of exec comms for the CEO and leadership team: speeches, keynote remarks, op-eds, talking points and interview prep. Writing-first role; wants direct CEO experience and some comms/thought-leadership background, sits in Corporate Comms but is not a press-office job.",
       "found": "2026-11-26",
       "added": "2026-11-26",
-      "verified": "2026-12-02"
+      "verified": "2026-12-03"
     },
     {
       "id": "spacex-8955890002",
@@ -1747,7 +1656,7 @@
       "note": "Starlink product comms for vehicles, agriculture and construction: customer stories, case studies, media kits, dealer marketing. Asks 5+ years at automotive/ag/heavy-equipment OEMs; ITAR (US person) required.",
       "found": "2026-11-26",
       "added": "2026-11-26",
-      "verified": "2026-12-02"
+      "verified": "2026-12-03"
     },
     {
       "id": "hasbro-4523180009",
@@ -1765,7 +1674,7 @@
       "note": "Lead editor on Dungeons & Dragons Universes Beyond books: narrative/setting content, multi-author edits, style guides. 5+ years editing.",
       "found": "2026-11-26",
       "added": "2026-11-26",
-      "verified": "2026-12-02"
+      "verified": "2026-12-03"
     },
     {
       "id": "reddit-8407327",
@@ -1783,7 +1692,7 @@
       "note": "KarmaLab creative strategy for advertisers: insight-led pitches and campaign ideas. 4+ years in advertising/media/creative strategy.",
       "found": "2026-11-26",
       "added": "2026-11-26",
-      "verified": "2026-12-02"
+      "verified": "2026-12-03"
     },
     {
       "id": "pmc-4758758005",
@@ -1801,7 +1710,7 @@
       "note": "Runs Variety social channels: breaking news, editorial content and campaigns; 2+ years social, short-form video editing.",
       "found": "2026-11-26",
       "added": "2026-11-26",
-      "verified": "2026-12-02"
+      "verified": "2026-12-03"
     },
     {
       "id": "pmc-4758518005",
@@ -1819,7 +1728,7 @@
       "note": "Photo editing for live event coverage: Golden Globes, New Year's Rockin' Eve, AMAs, premieres; nights and weekends.",
       "found": "2026-11-26",
       "added": "2026-11-26",
-      "verified": "2026-12-02"
+      "verified": "2026-12-03"
     },
     {
       "id": "chainguard-4728689006",
@@ -1837,7 +1746,7 @@
       "note": "Runs brand creative production (campaigns, events, video) from brief to launch, managing agencies and budgets. 5-7+ years creative production.",
       "found": "2026-11-26",
       "added": "2026-11-26",
-      "verified": "2026-12-02"
+      "verified": "2026-12-03"
     },
     {
       "id": "nexstar-REQ-43766",
@@ -1855,7 +1764,7 @@
       "note": "News photographer/editor and live-truck operator for KTLA; 5+ years ENG shooting and editing.",
       "found": "2026-11-26",
       "added": "2026-11-26",
-      "verified": "2026-12-02"
+      "verified": "2026-12-03"
     },
     {
       "id": "nexstar-REQ-43697",
@@ -1873,7 +1782,7 @@
       "note": "Field segment producer for KTLA's Emmy-winning live Rose Parade coverage (Dec-Jan temp); 3-5 yrs live production.",
       "found": "2026-11-27",
       "added": "2026-11-27",
-      "verified": "2026-12-02"
+      "verified": "2026-12-03"
     },
     {
       "id": "crunchyroll-8414354",
@@ -1891,7 +1800,7 @@
       "note": "Full-time role building and running the single campaign plan across functional and regional teams for Crunchyroll's anime marketing campaigns.",
       "found": "2026-11-27",
       "added": "2026-11-27",
-      "verified": "2026-12-02"
+      "verified": "2026-12-03"
     },
     {
       "id": "articlegroup-6264413004",
@@ -1909,7 +1818,7 @@
       "note": "Design-side creative lead for executive keynotes (AWS, CrowdStrike) at a keynote agency; visual/design leadership, not copy.",
       "found": "2026-11-28",
       "added": "2026-11-28",
-      "verified": "2026-12-02"
+      "verified": "2026-12-03"
     },
     {
       "id": "webtoon-827dc7a8",
@@ -1927,7 +1836,7 @@
       "note": "Freelance short-form comedy skits and trailers for WEBTOON's social channels; needs video editing and motion graphics as well as scripting. Open since April.",
       "found": "2026-11-28",
       "added": "2026-11-28",
-      "verified": "2026-12-02"
+      "verified": "2026-12-03"
     },
     {
       "id": "lindawernerassociates-5443195008",
@@ -1945,7 +1854,7 @@
       "note": "Staffing-agency role testing AI models and writing system prompts for tone and personality; asks 5+ years in writing, editing or production. Generic AI-evaluation work, not creative-writing specific.",
       "found": "2026-11-28",
       "added": "2026-11-28",
-      "verified": "2026-12-02"
+      "verified": "2026-12-03"
     },
     {
       "id": "lindawernerassociates-5487080008",
@@ -1963,7 +1872,7 @@
       "note": "Shapes a new executive-hosted video and audio podcast for a big tech company: episode ideas, guest booking, interview questions and host prep. Asks 8+ years in editorial, media or podcast production; sits in comms but is editorial and show-building, not media relations. Staffing-agency contract, client unnamed.",
       "found": "2026-11-29",
       "added": "2026-11-29",
-      "verified": "2026-12-02"
+      "verified": "2026-12-03"
     },
     {
       "id": "later-8961505002",
@@ -1981,7 +1890,7 @@
       "note": "Leads the brand creative team at an influencer-marketing company across digital, video, print and events; design-leaning creative leadership.",
       "found": "2026-11-29",
       "added": "2026-11-29",
-      "verified": "2026-12-02"
+      "verified": "2026-12-03"
     },
     {
       "id": "spacex-8942070002",
@@ -1999,7 +1908,7 @@
       "note": "Concepts and produces 2D animation explaining SpaceX missions for public and internal audiences; After Effects portfolio required, ITAR eligibility required.",
       "found": "2026-11-29",
       "added": "2026-11-29",
-      "verified": "2026-12-02"
+      "verified": "2026-12-03"
     },
     {
       "id": "lmu-R15986",
@@ -2017,7 +1926,8 @@
       "note": "Leads LMU's fundraising and alumni communications team: campaign messaging, donor storytelling, multichannel content. Open since August.",
       "found": "2026-11-29",
       "added": "2026-11-29",
-      "verified": "2026-12-02"
+      "verified": "2026-12-02",
+      "check_failures": 1
     },
     {
       "id": "spacex-8946337002",
@@ -2035,25 +1945,7 @@
       "note": "Contract gig work: evaluate and write expert-level writing to train Grok; asks 5+ years professional writing in a specialty (creative fiction, copy, etc.) and prefers verifiable credits. Replaces the closed xAI board version.",
       "found": "2026-12-01",
       "added": "2026-12-01",
-      "verified": "2026-12-02"
-    },
-    {
-      "id": "spacex-8946311002",
-      "company": "SpaceX (SpaceXSI)",
-      "title": "Events Lead",
-      "type": "Full-time",
-      "location": "Los Angeles, CA",
-      "pay": "$125,000-$150,000",
-      "posted": "2026-11-30",
-      "closes": "",
-      "url": "https://job-boards.greenhouse.io/spacex/jobs/8946311002",
-      "lane": "events",
-      "for": "all",
-      "status": "open",
-      "note": "End-to-end planning and onsite production of VIP, customer and third-party events for SpaceXSI (Grok); 5+ years event planning, heavy travel and weekends.",
-      "found": "2026-12-01",
-      "added": "2026-12-01",
-      "verified": "2026-12-02"
+      "verified": "2026-12-03"
     },
     {
       "id": "lindawernerassociates-5495983008",
@@ -2071,7 +1963,7 @@
       "note": "Coordinates delivery of immersive sports highlights across leagues: schedules, masters, QC and publishing; 5+ years post coordination, Thu-Mon afternoons/evenings.",
       "found": "2026-12-01",
       "added": "2026-12-01",
-      "verified": "2026-12-02"
+      "verified": "2026-12-03"
     },
     {
       "id": "buzzfeed-8432442",
@@ -2088,7 +1980,7 @@
       "note": "BuzzFeed Studios role booking celebrity talent and directing shoots for BuzzFeed video channels; wants a deep rolodex of talent, reps and agents.",
       "found": "2026-12-02",
       "added": "2026-12-02",
-      "verified": "2026-12-02",
+      "verified": "2026-12-03",
       "status": "open"
     },
     {
@@ -2106,7 +1998,7 @@
       "note": "LA-based production director at an experiential agency (clients Nike, Meta, Stripe, OpenAI) running trade-show booths, partner summits and brand activations end to end.",
       "found": "2026-12-02",
       "added": "2026-12-02",
-      "verified": "2026-12-02",
+      "verified": "2026-12-03",
       "status": "open"
     },
     {
@@ -2124,8 +2016,98 @@
       "note": "Production manager for live, livestream and hybrid brand events at a sports/entertainment experiential agency; strong technical production (AV, lighting) background wanted.",
       "found": "2026-12-02",
       "added": "2026-12-02",
-      "verified": "2026-12-02",
+      "verified": "2026-12-03",
       "status": "open"
+    },
+    {
+      "id": "riotgames-8244016",
+      "company": "Riot Games",
+      "title": "Director, Marketing Creative Direction - Unpublished R&D Product",
+      "type": "Full-time",
+      "location": "Los Angeles, CA",
+      "pay": "",
+      "posted": "2026-12-02",
+      "closes": "",
+      "url": "https://job-boards.greenhouse.io/riotgames/jobs/8244016",
+      "lane": "Creative leadership (games)",
+      "for": "fish",
+      "status": "open",
+      "note": "Builds and leads the marketing creative team for a new Riot game: brand, trailers, flagship animation, live-event touchpoints. Asks 10+ yrs leading creative in games, animation, entertainment or agency; Rocket Power and MTV branded work fit, the stretch is games-marketing and team-building depth.",
+      "found": "2026-12-03",
+      "added": "2026-12-03",
+      "verified": "2026-12-03"
+    },
+    {
+      "id": "riotgames-8400949",
+      "company": "Riot Games",
+      "title": "Marketing Creative Director III",
+      "type": "Full-time",
+      "location": "Los Angeles, CA or Mercer Island, WA",
+      "pay": "",
+      "posted": "2026-12-02",
+      "closes": "",
+      "url": "https://job-boards.greenhouse.io/riotgames/jobs/8400949",
+      "lane": "Creative direction (games)",
+      "for": "all",
+      "status": "open",
+      "note": "Hands-on creative director for game trailers and cinematics on an unannounced Riot title; asks 6+ yrs developing trailers in games, entertainment or agency.",
+      "found": "2026-12-03",
+      "added": "2026-12-03",
+      "verified": "2026-12-03"
+    },
+    {
+      "id": "samsara-8325219",
+      "company": "Samsara",
+      "title": "Creative Director",
+      "type": "Full-time",
+      "location": "Remote (US/Canada)",
+      "pay": "$127,960–$205,650",
+      "posted": "2026-12-02",
+      "closes": "",
+      "url": "https://job-boards.greenhouse.io/samsara/jobs/8325219",
+      "lane": "Creative direction (tech)",
+      "for": "all",
+      "status": "open",
+      "note": "Leads corporate-marketing creative (campaigns, visual brand, video) with AI-native workflows; visual-brand heavy.",
+      "found": "2026-12-03",
+      "added": "2026-12-03",
+      "verified": "2026-12-03"
+    },
+    {
+      "id": "andurilindustries-5125854007",
+      "company": "Anduril",
+      "title": "Senior Videographer - Test & Evaluation",
+      "type": "Full-time",
+      "location": "Costa Mesa, CA",
+      "pay": "$117,000–$154,000",
+      "posted": "2026-12-02",
+      "closes": "",
+      "url": "https://job-boards.greenhouse.io/andurilindustries/jobs/5125854007",
+      "lane": "Video production (defense)",
+      "for": "all",
+      "status": "open",
+      "note": "Shoots test flights and campaigns for engineering, marketing and recruiting; cinema and high-speed cameras, drones; US citizenship required.",
+      "found": "2026-12-03",
+      "added": "2026-12-03",
+      "verified": "2026-12-03"
+    },
+    {
+      "id": "paramount-1444707200",
+      "company": "Entertainment Tonight (Paramount/Skydance)",
+      "title": "Social Media Producer, Instagram",
+      "type": "Full-time (hybrid)",
+      "location": "Studio City, CA or New York, NY",
+      "pay": "$80,000–$90,000",
+      "posted": "2026-11-26",
+      "closes": "",
+      "url": "https://careers.paramount.com/job/Studio-City-Entertainment-Tonight-Social-Media-Producer%2C-Instagram-CA-91604/1444707200/",
+      "lane": "Social video (entertainment news)",
+      "for": "all",
+      "status": "open",
+      "note": "Produces Entertainment Tonight's Instagram content from the show's coverage.",
+      "found": "2026-12-03",
+      "added": "2026-12-03",
+      "verified": "2026-12-03"
     }
   ]
 }
