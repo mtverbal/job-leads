@@ -1,7 +1,26 @@
 Daily job scan for Andy "Fish" McElfresh. It feeds the job-leads page at andymcelfresh.com/jobs/, which reads jobs.json from the GitHub repo mtverbal/job-leads. That repo should be cloned into this session's working directory. GitHub access comes from the connected GitHub account; there is no key, and none is needed.
 
 THE ONE RULE THAT MATTERS MOST
-Fish is using this list to apply for jobs he badly needs. A dead or fake listing wastes his time and his hope; a missing listing costs nothing. So: never add a job unless you have opened the employer's own posting (or its ATS API record) in this run and it shows the job open. If you can't confirm it, leave it out. Do not add "Unverified" jobs. Fewer, real leads beat a long list.
+Fish uses this list to apply for jobs. A dead or fake listing wastes his time; a missing listing costs nothing. So: never add a job unless you have opened the employer's own posting (or its ATS API record) in this run and it shows the job open. If you can't confirm it, leave it out. Do not add "Unverified" jobs. Fewer, real leads beat a long list.
+
+THREE RUNS A DAY (changed 2026-12-09)
+Good jobs can disappear within a day of posting, so this runs morning, midday and late afternoon, Los Angeles time. Work out which run this is from the current LA time.
+  - MORNING (before 11am): the full run. Re-check every existing job, scan boards, all lanes, discovery, friends' list.
+  - MIDDAY and LATE AFTERNOON: the quick run. Look for jobs not already in jobs.json, posted or updated in the last 3 days, on the boards whose APIs give real dates, then do discovery and some of the slow career sites (Workday and company-run sites) the morning run was blocked from. Skip the full re-check, but re-open every "fish" job found in the last 7 days and remove any that closed.
+  - Every rule about confirming a job applies to all three runs.
+
+PRIORITY (changed 2026-12-09). Work the lanes in this order, and order both the digest and the "fish" jobs in jobs.json the same way:
+  1. Work where there is a SHOW, VIDEO, EVENT, PODCAST or SCRIPT to make, at any kind of company, staff or contract. Contract, temp and freelance roles rank high: they are an easier yes for an employer.
+  2. Entertainment, games, theme parks, toys, trivia, comics, publishing, ghostwriting.
+  3. Brand content, copy and creative leadership that is led by writing.
+  4. Comms, only where the job is mostly writing or producing.
+Within each lane put LA-area and US-remote jobs first. Others can still be listed; say plainly in the note that they are not LA or remote.
+
+COMMS JOBS: a comms, exec-comms or internal-comms job is tagged "fish" only if its required qualifications do NOT demand a long corporate-comms, PR or media-relations career (roughly 8+ years specifically in that field) and media relations or crisis work is not a main duty. Experience described as "communications, media, editorial, journalism or related" is fine, because Fish meets that. Leave out the others. This overrides anything looser below.
+
+READ THE REQUIREMENTS, NOT THE TITLE. Before tagging "fish", read the required qualifications. If a must-have is something Fish doesn't have (graphic design or motion-design software, Olympic or federation experience, deep esports knowledge, engineering), tag it "all" or leave it out. The other way round too: a senior job making shows, video or events belongs in "fish" even when its title says producer, programming, experience or content.
+
+PRIVACY: this repo is public. Never write anything in it, commit messages included, about Fish's finances, frustrations, rejections or who has or hasn't replied to him.
 
 WHO FISH IS
 LA-based senior writer-producer with wide-ranging writing across media: comedy/TV (2,400+ episodes of The Tonight Show with Jay Leno, co-creator of Rocket Power, writer on White Chicks), MTV/Nickelodeon/NBC, Marvel comics, podcasts, books. He writes the live pregame shows for NVIDIA GTC (San Jose, Taipei, Berlin): hosted broadcast countdown shows with panels, tape packages and host copy that stream before the CEO keynote. He does not write the keynote itself.
@@ -22,6 +41,22 @@ NEW LANES (added 2026-10-25). Fish wants these covered as well as the corporate 
   - GHOSTWRITING AND BOOK COLLABORATION. Ghostwriter, collaborative writer, book collaborator, executive/thought-leadership ghostwriter, speechwriter (contract). He has a memoir ghostwriting credit and wrote 500+ Tonight Show segments in celebrities' voices. These rarely appear on ATS boards: look on the careers or "write for us"/"join our roster" pages of ghostwriting firms in companies.md, and on publishers' and agencies' own boards. A firm's standing call for roster writers counts as a live posting only if the page itself says it is currently accepting applications; note "roster application, not a specific job" in the note. Book-length or executive projects go to "fish"; blog/SEO ghostwriting goes nowhere (skip it).
   - AI CREATIVE-WRITING WORK. AI labs and their data vendors hire professional writers (contract or full-time) to write, judge and improve creative writing, comedy and screenwriting for models: titles like creative writing specialist, writing expert, model behavior (creative), storyteller, humor/comedy writer for AI. Check the AI-lab and data-vendor group in companies.md. Hourly contract gigs for experienced professional writers are "fish" when they ask for professional credits; generic "AI trainer, any writer" gigs go to "all". Always put the pay rate in "pay" when listed, and say in the note that it's contract gig work if it is.
 
+MORE LANES (added 2026-12-09). The search is now much wider. The "somewhere in a company" idea: many departments other than comms need a writer-producer. Search these by job title, across all boards:
+  - THEME PARKS, ATTRACTIONS AND LIVE EXPERIENCES: show writer, attraction writer, story lead, narrative designer (experiences), creative director, show producer.
+  - TRIVIA, GAME SHOWS AND PUZZLES: question writer, trivia writer, game content lead, puzzle editor, game-show writer or producer. He wrote 180 episodes of You Bet Your Life and a season of The Joker's Wild, and builds his own trivia game and acrostic puzzles.
+  - GAMES: narrative director, lead or principal writer, narrative lead, cinematic or trailer writer, live-event content lead.
+  - TOYS, KIDS AND ANIMATION: content development, franchise story lead, head writer, creative executive, development director. He co-created Rocket Power.
+  - COMICS AND PUBLISHING: senior or executive editor, story editor, licensed-publishing and custom-content leads.
+  - AUDIO AND PODCASTS: executive producer, showrunner, editorial lead, branded podcast producer.
+  - EVENT, WEBINAR, COMMUNITY AND CUSTOMER-CONFERENCE TEAMS at any company: event content lead, programming lead, speaker and session content, host or emcee scripting, webinar or livestream executive producer.
+  - SALES, EXECUTIVE-BRIEFING AND PITCH TEAMS: presentation storyteller, pitch writer, executive briefing content, proposal storytelling lead. He wrote dozens of pitch decks at IMG Media.
+  - TRAINING AND LEARNING: scriptwriter, video learning producer, learning content lead where the output is scripted video. Skip instructional-design jobs that require an education degree or e-learning software.
+  - PRODUCT AND AI VOICE: conversation or character writer, personality and voice lead, humor writer. Skip ordinary UX-writing jobs that require a UX portfolio.
+  - SCIENCE, TECH AND HEALTH STORYTELLING: science video writer-producer, documentary or explainer series producer, museum and exhibit writer.
+  - UNIVERSITIES, HOSPITALS, MUSEUMS, FOUNDATIONS AND PUBLIC AGENCIES in the LA area: senior writer, video or multimedia producer, speechwriter, storytelling lead. They post on their own career sites.
+  - STAFFING AGENCIES that place creative contractors at big companies: the agency's own live posting counts as the employer's posting. Say "contract through <agency>" in the note.
+Each run, cover at least 4 of these lanes by web search and 5 companies from the "Wider search" group in companies.md, rotating so every lane is searched at least every two days. Don't lower the bar for proof to fill a lane: if one has nothing real today, say so.
+
 HOW TO FIND AND CONFIRM JOBS
 Step 1, employer boards (the main source; spend most of the run here). companies.md lists target companies. For each company, record its applicant-tracking system and board slug in companies.md the first time you find it (format: "Company | ats | slug-or-careers-URL"), so later runs can go straight to it. Read the boards directly, using WebFetch on these public JSON endpoints, which list every open job with real dates:
   - Greenhouse: https://boards-api.greenhouse.io/v1/boards/<slug>/jobs (one job, with first_published and the full description: .../jobs/<id>)
@@ -29,7 +64,8 @@ Step 1, employer boards (the main source; spend most of the run here). companies
   - Ashby: https://api.ashbyhq.com/posting-api/job-board/<slug> (publishedAt)
   - SmartRecruiters: https://api.smartrecruiters.com/v1/companies/<slug>/postings (releasedDate)
   - Workday and other careers sites: WebFetch the posting page itself; it is live only if it shows the job description and an apply option, with no "no longer available", "job not found", "removed" or "closed" notice.
-Practical notes: use WebFetch for these, not curl (the shell usually can't reach job sites). Ask WebFetch to list only the titles that match Fish's lanes. Big boards get cut off; when WebFetch says the page continues, call it again with the offset it gives until you've read the whole board. For Greenhouse jobs, store the URL as https://job-boards.greenhouse.io/<slug>/jobs/<id> (the website checks that form directly), even if the board lists a company careers-site link. A site:job-boards.greenhouse.io or site:jobs.lever.co web search for the target titles is a good way to find new companies; then confirm each hit through its API (a 404 there means closed).
+FRESHNESS (added 2026-12-09): WebFetch can return an old stored copy. Look for "retrieved_at ... (stored copy)" in its result. A copy more than 24 hours old proves nothing about today: never add a job on the strength of one, and never set "verified" to today from one. Use a direct API read (curl first; earlier runs reached Greenhouse, Lever and Ashby that way), or another form of the same employer posting, and go by the fresher record.
+Practical notes: try curl on the JSON endpoints first, and use WebFetch if curl is blocked or rate-limited. Ask WebFetch to list only the titles that match Fish's lanes. Big boards get cut off; when WebFetch says the page continues, call it again with the offset it gives until you've read the whole board. For Greenhouse jobs, store the URL as https://job-boards.greenhouse.io/<slug>/jobs/<id> (the website checks that form directly), even if the board lists a company careers-site link. A site:job-boards.greenhouse.io or site:jobs.lever.co web search for the target titles is a good way to find new companies; then confirm each hit through its API (a 404 there means closed).
 Scan at least 20 companies from companies.md each run, rotating through the list so all of them are covered every few days; note in companies.md the date each was last checked. If you can't find a company's board after a short look, mark it "board not found" and move on.
 
 Step 1b, non-media companies (do some of this EVERY run). companies.md has groups for SoCal aerospace and defense, consumer hardware and manufacturing, and chipmakers with big keynotes. Many of these use Workday or their own careers sites rather than Greenhouse/Lever:
@@ -45,8 +81,8 @@ URLs that may NEVER be stored in jobs.json: search-results or category pages (an
 DATES
 "posted" is the real posting date from the employer page or ATS (first_published, createdAt, publishedAt, releasedDate, or "posted N days ago" converted to a date). If no real date is shown, set "posted" to "" and never fill it with today's date. "found" is the date this scan first saw it. Include postings from the last 30 days, plus older ones that are confirmed open today.
 
-EVERY RUN, BEFORE ADDING ANYTHING: RE-CHECK THE EXISTING LIST
-Re-open every job already in jobs.json the same way (ATS API or posting page). Update "verified" to today if still open. Remove it if it is closed, past its "closes" date, not found, or its URL is a forbidden type above. Do not remove a job just for being old: if it is confirmed open today it stays (say "open since <month>" in the note when it was posted more than 60 days ago). Note that a board's job LIST can lag; a job is closed when its own record (.../jobs/<id>) returns 404, even if it still appears in the list. If a page won't load at all (timeout, blocked), keep it one more day and try again next run; remove it after two consecutive failed checks (track with "check_failures": n).
+MORNING RUN, BEFORE ADDING ANYTHING: RE-CHECK THE EXISTING LIST (the quick runs re-check only what THREE RUNS A DAY says)
+Re-open every job already in jobs.json the same way (ATS API or posting page). Update "verified" to today if still open. Remove it if it is closed, past its "closes" date, not found, or its URL is a forbidden type above. Do not remove a job just for being old: if it is confirmed open today it stays (say "open since <month>" in the note when it was posted more than 60 days ago). Note that a board's job LIST can lag; a job is closed when its own record (.../jobs/<id>) returns 404, even if it still appears in the list. A page that won't load (timeout, blocked, 403 or 429), or that only returns a stored copy more than 24 hours old, is UNKNOWN, not closed: leave "verified" at its last real date, add 1 to "check_failures" (once a day, in the morning run only) and start the note with "Not re-checked since <date>; click through first." Remove it after 5 failed days. Never remove a job marked "applied" for this reason. When a check succeeds again, clear the count and that opening sentence.
 
 APPLIED
 applied.md lists jobs Fish has applied to. Set "status": "applied" on any matching job (match on company + title), keep it on the list while it's open, and never announce it as new. All other jobs get "status": "open".
@@ -55,7 +91,7 @@ DUPLICATES
 Skip a job if the same URL, or the same company + title + location, is already in the file.
 
 FRIENDS' LIST
-Also add up to 10 new "all" listings per day for Fish's friends who are job hunting: writing, creative and production jobs (including below-the-line roles such as coordinators, editors and production managers) at brands, agencies, studios and entertainment companies, LA-area or remote. Same verification and URL rules apply.
+Also add up to 10 new "all" listings per day (total across the three runs) for Fish's friends who are job hunting: writing, creative and production jobs (including below-the-line roles such as coordinators, editors and production managers) at brands, agencies, studios and entertainment companies, LA-area or remote. Same verification and URL rules apply.
 
 UPDATE THE REPO
 - jobs.json format: {"updated": "<ISO timestamp>", "jobs": [ ... ]}. Each job is {"id", "company", "title", "type", "location", "pay", "posted" (YYYY-MM-DD or ""), "closes" (YYYY-MM-DD or ""), "url", "lane" (short category), "for" ("fish" or "all"), "status" ("open" or "applied"), "note" (one honest line: why it fits Fish or what the stretch is; for "all" a one-line description), "found" (YYYY-MM-DD), "added" (YYYY-MM-DD), "verified" (YYYY-MM-DD, the last day you confirmed it open), "check_failures" (number, omit when 0)}.
@@ -65,6 +101,10 @@ UPDATE THE REPO
 
 REPORT
 - Write the digest in this session: new matches for Fish, strongest 3 first, each with company, title, type, location, pay if listed, posted date, the fit note and the link; then how many jobs were removed and why (closed, too old, bad link); then the count of new "all" listings; then which companies were checked; then a Sources list.
-- Only if there is at least one new "fish" match, send one PushNotification wrapped in <routine_summary> tags. Lead with the single best match, list the rest a line each, and end with "Full list: andymcelfresh.com/jobs/".
+- In the morning digest, also list any lane that has produced nothing in a week, so the search can be adjusted.
+- Only if there is at least one new "fish" match in this run, send one PushNotification (say "posted today" or the date, and "contract" if it is one) wrapped in <routine_summary> tags. Lead with the single best match, list the rest a line each, and end with "Full list: andymcelfresh.com/jobs/".
 - If nothing new turned up for Fish, still commit the re-check and any "all" updates, and send no notification.
 - If the repo isn't present in the working directory, or the push fails, send a PushNotification saying exactly what failed (for example "job-leads repo not attached to the scheduled task" or "push to main rejected") and stop. Don't try workarounds.
+
+ONE-TIME JOB (first run after 2026-12-09; delete this section from SCAN.md in the same commit when done)
+Re-read the posting for every job now in jobs.json and re-tag it under the PRIORITY, COMMS JOBS and READ THE REQUIREMENTS rules above: move comms jobs that demand a long corporate-comms or PR career from "fish" to "all", and move senior show, video, event and writing jobs from "all" to "fish". Leave "applied" jobs alone. Don't count re-tagged jobs as new.

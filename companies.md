@@ -25,6 +25,16 @@ Gotham Ghostwriters (roster), Reedsy (marketplace application), Scribe Media, Fo
 ## AI labs and data vendors hiring professional writers (added 2026-10-25)
 Anthropic, OpenAI, Google DeepMind, Meta, xAI, Character.AI, Inflection, Runway, Higgsfield, Scale AI / Outlier, Mercor, Invisible Technologies, Turing, Surge AI, Handshake AI
 
+## Wider search (added 2026-12-09; find each one's board on first visit, and drop any that has none)
+Theme parks and experiences: Walt Disney Imagineering, Universal Creative, Meow Wolf, Sphere Entertainment, Cosm, Thinkwell Group, BRC Imagination Arts, Netflix House
+Trivia, games and puzzles: Jackbox Games, Sony Pictures Television (Jeopardy!, Wheel of Fortune), Game Show Network, Trivia/puzzle teams at The New York Times Games and LinkedIn, Scopely, Blizzard, Insomniac, Naughty Dog, Santa Monica Studio, Respawn, Infinity Ward
+Toys, kids and animation: Mattel (El Segundo), Spin Master, Funko, Jakks Pacific, MGA Entertainment, Nickelodeon, DreamWorks Animation, Moonbug, Sesame Workshop, PBS SoCal
+Comics and publishing: Marvel, DC (Burbank), Dark Horse, Skybound, BOOM!, WEBTOON, Penguin Random House
+Audio and podcasts: Audible, Wondery/Amazon, SiriusXM, iHeart, Spotify, Pushkin, LAist
+Training and learning: LinkedIn Learning, Coursera, Duolingo, Khan Academy (MasterClass is excluded)
+Science, museums and public institutions: JPL, Caltech, USC, UCLA, Cedars-Sinai, Kaiser Permanente, City of Hope, Getty, LACMA, Academy Museum, Natural History Museum of LA County, California Science Center, Griffith Observatory, LA Phil, Metro
+Creative staffing agencies: Creative Circle, Robert Half, Aquent, 24 Seven, Onward Search, Linda Werner & Associates, Magnit (Apple contractors)
+
 ## Boards found (Company | ats | slug | last checked)
 Jack Morton | greenhouse | jackmortonworldwide | 2026-10-15
 Autodesk | workday | autodesk.wd1.myworkdayjobs.com/en-US/Ext | 2026-10-10
