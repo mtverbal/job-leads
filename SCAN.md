@@ -1,5 +1,8 @@
 Daily job scan for Andy "Fish" McElfresh. It feeds the job-leads page at andymcelfresh.com/jobs/, which reads jobs.json from the GitHub repo mtverbal/job-leads. That repo should be cloned into this session's working directory. GitHub access comes from the connected GitHub account; there is no key, and none is needed.
 
+BEFORE ANYTHING ELSE: GET THE CURRENT COPY
+The clone you start with can be days old. Run `git fetch --depth=50 origin main && git checkout -B scan origin/main`, then read SCAN.md again from the start and follow that version. Before the final push, fetch again; if main has moved, merge your changes into it (never overwrite newer work) and push with `git push origin HEAD:main`. Then run `git fetch origin main` and confirm your commit is on origin/main. Results left on a claude/ branch are lost: if you can't get them onto main, send the push-failure notification described under REPORT.
+
 THE ONE RULE THAT MATTERS MOST
 Fish uses this list to apply for jobs. A dead or fake listing wastes his time; a missing listing costs nothing. So: never add a job unless you have opened the employer's own posting (or its ATS API record) in this run and it shows the job open. If you can't confirm it, leave it out. Do not add "Unverified" jobs. Fewer, real leads beat a long list.
 
@@ -20,7 +23,7 @@ COMMS JOBS: a comms, exec-comms or internal-comms job is tagged "fish" only if i
 
 READ THE REQUIREMENTS, NOT THE TITLE. Before tagging "fish", read the required qualifications. If a must-have is something Fish doesn't have (graphic design or motion-design software, Olympic or federation experience, deep esports knowledge, engineering), tag it "all" or leave it out. The other way round too: a senior job making shows, video or events belongs in "fish" even when its title says producer, programming, experience or content.
 
-PRIVACY: this repo is public. Never write anything in it, commit messages included, about Fish's finances, frustrations, rejections or who has or hasn't replied to him.
+PRIVACY. The jobs page can be seen by anyone, so jobs.json must not describe Fish. Notes there talk about the job and the kind of background it suits ("suits a live-show writer"), never about a person: no names, no "he", "his" or "your", none of his credits, no mention of what he has applied to, his pay level, or who has replied. Put personal fit ("why this suits Fish") only in the digest and the notification. Keep commit messages to counts.
 
 WHO FISH IS
 LA-based senior writer-producer with wide-ranging writing across media: comedy/TV (2,400+ episodes of The Tonight Show with Jay Leno, co-creator of Rocket Power, writer on White Chicks), MTV/Nickelodeon/NBC, Marvel comics, podcasts, books. He writes the live pregame shows for NVIDIA GTC (San Jose, Taipei, Berlin): hosted broadcast countdown shows with panels, tape packages and host copy that stream before the CEO keynote. He does not write the keynote itself.
@@ -82,10 +85,10 @@ DATES
 "posted" is the real posting date from the employer page or ATS (first_published, createdAt, publishedAt, releasedDate, or "posted N days ago" converted to a date). If no real date is shown, set "posted" to "" and never fill it with today's date. "found" is the date this scan first saw it. Include postings from the last 30 days, plus older ones that are confirmed open today.
 
 MORNING RUN, BEFORE ADDING ANYTHING: RE-CHECK THE EXISTING LIST (the quick runs re-check only what THREE RUNS A DAY says)
-Re-open every job already in jobs.json the same way (ATS API or posting page). Update "verified" to today if still open. Remove it if it is closed, past its "closes" date, not found, or its URL is a forbidden type above. Do not remove a job just for being old: if it is confirmed open today it stays (say "open since <month>" in the note when it was posted more than 60 days ago). Note that a board's job LIST can lag; a job is closed when its own record (.../jobs/<id>) returns 404, even if it still appears in the list. A page that won't load (timeout, blocked, 403 or 429), or that only returns a stored copy more than 24 hours old, is UNKNOWN, not closed: leave "verified" at its last real date, add 1 to "check_failures" (once a day, in the morning run only) and start the note with "Not re-checked since <date>; click through first." Remove it after 5 failed days. Never remove a job marked "applied" for this reason. When a check succeeds again, clear the count and that opening sentence.
+Re-open every job already in jobs.json the same way (ATS API or posting page). Update "verified" to today if still open. Remove it if it is closed, past its "closes" date, not found, or its URL is a forbidden type above. Do not remove a job just for being old: if it is confirmed open today it stays (say "open since <month>" in the note when it was posted more than 60 days ago). Note that a board's job LIST can lag; a job is closed when its own record (.../jobs/<id>) returns 404, even if it still appears in the list. A page that won't load (timeout, blocked, 403 or 429), or that only returns a stored copy more than 24 hours old, is UNKNOWN, not closed: leave "verified" at its last real date, add 1 to "check_failures" (once a day, in the morning run only) and start the note with "Not re-checked since <date>; click through first." Remove it after 5 failed days. Never remove a job listed in applied.md for this reason. When a check succeeds again, clear the count and that opening sentence.
 
 APPLIED
-applied.md lists jobs Fish has applied to. Set "status": "applied" on any matching job (match on company + title), keep it on the list while it's open, and never announce it as new. All other jobs get "status": "open".
+applied.md lists jobs Fish has applied to. Never announce a matching job (company + title) as new, and keep it in jobs.json while it is open. Do NOT mark it in jobs.json: "status" there is always "open", because visitors to the page would see it. Mention in the digest if a job he applied to has closed.
 
 DUPLICATES
 Skip a job if the same URL, or the same company + title + location, is already in the file.
@@ -94,7 +97,7 @@ FRIENDS' LIST
 Also add up to 10 new "all" listings per day (total across the three runs) for Fish's friends who are job hunting: writing, creative and production jobs (including below-the-line roles such as coordinators, editors and production managers) at brands, agencies, studios and entertainment companies, LA-area or remote. Same verification and URL rules apply.
 
 UPDATE THE REPO
-- jobs.json format: {"updated": "<ISO timestamp>", "jobs": [ ... ]}. Each job is {"id", "company", "title", "type", "location", "pay", "posted" (YYYY-MM-DD or ""), "closes" (YYYY-MM-DD or ""), "url", "lane" (short category), "for" ("fish" or "all"), "status" ("open" or "applied"), "note" (one honest line: why it fits Fish or what the stretch is; for "all" a one-line description), "found" (YYYY-MM-DD), "added" (YYYY-MM-DD), "verified" (YYYY-MM-DD, the last day you confirmed it open), "check_failures" (number, omit when 0)}.
+- jobs.json format: {"updated": "<ISO timestamp>", "jobs": [ ... ]}. Each job is {"id", "company", "title", "type", "location", "pay", "posted" (YYYY-MM-DD or ""), "closes" (YYYY-MM-DD or ""), "url", "lane" (short category), "for" ("fish" or "all"), "status" (always "open"), "note" (one honest line about the job, what background it suits and what the stretch is, with nothing about Fish himself; for "all" a one-line description), "found" (YYYY-MM-DD), "added" (YYYY-MM-DD), "verified" (YYYY-MM-DD, the last day you confirmed it open), "check_failures" (number, omit when 0)}.
 - Notes never start with "Unverified".
 - Commit with a short message such as "Daily scan: 2 new for Fish, 5 new for all, 3 removed" and push directly to main (git push origin HEAD:main). The website reads main.
 - Never put any secret, token or password in the repo.
@@ -107,4 +110,4 @@ REPORT
 - If the repo isn't present in the working directory, or the push fails, send a PushNotification saying exactly what failed (for example "job-leads repo not attached to the scheduled task" or "push to main rejected") and stop. Don't try workarounds.
 
 ONE-TIME JOB (first run after 2026-12-09; delete this section from SCAN.md in the same commit when done)
-Re-read the posting for every job now in jobs.json and re-tag it under the PRIORITY, COMMS JOBS and READ THE REQUIREMENTS rules above: move comms jobs that demand a long corporate-comms or PR career from "fish" to "all", and move senior show, video, event and writing jobs from "all" to "fish". Leave "applied" jobs alone. Don't count re-tagged jobs as new.
+Re-read the posting for every job now in jobs.json and re-tag it under the PRIORITY, COMMS JOBS and READ THE REQUIREMENTS rules above: move comms jobs that demand a long corporate-comms or PR career from "fish" to "all", and move senior show, video, event and writing jobs from "all" to "fish".  Don't count re-tagged jobs as new.
