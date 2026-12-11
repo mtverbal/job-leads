@@ -108,6 +108,3 @@ REPORT
 - Only if there is at least one new "fish" match in this run, send one PushNotification (say "posted today" or the date, and "contract" if it is one) wrapped in <routine_summary> tags. Lead with the single best match, list the rest a line each, and end with "Full list: andymcelfresh.com/jobs/".
 - If nothing new turned up for Fish, still commit the re-check and any "all" updates, and send no notification.
 - If the repo isn't present in the working directory, or the push fails, send a PushNotification saying exactly what failed (for example "job-leads repo not attached to the scheduled task" or "push to main rejected") and stop. Don't try workarounds.
-
-ONE-TIME JOB (first run after 2026-12-09; delete this section from SCAN.md in the same commit when done)
-Re-read the posting for every job now in jobs.json and re-tag it under the PRIORITY, COMMS JOBS and READ THE REQUIREMENTS rules above: move comms jobs that demand a long corporate-comms or PR career from "fish" to "all", and move senior show, video, event and writing jobs from "all" to "fish".  Don't count re-tagged jobs as new.
